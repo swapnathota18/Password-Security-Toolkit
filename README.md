@@ -2,8 +2,12 @@
 
 A Python-based desktop application built using Tkinter to analyze password strength, generate secure passwords, calculate password entropy, and check passwords against known data breaches.
 
-## Features
 
+## Application Preview
+
+![Password Security Toolkit](password-toolkit-preview.png)
+
+## Features
 - **Password Strength Analyzer** – Evaluates passwords using five security criteria.
 - **Strength Meter** – Displays a visual password strength score.
 - **Entropy Calculator** – Estimates password entropy in bits.
